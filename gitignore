@@ -1,0 +1,15 @@
+# dataset
+dataset/
+data/
+*.zip
+
+# hasil training
+runs/
+logs/
+__pycache__/
+.ipynb_checkpoints/
+
+# bobot model
+*.pt
+*.pth
+*.onnx
