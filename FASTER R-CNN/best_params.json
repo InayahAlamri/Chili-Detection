@@ -1,0 +1,15 @@
+{
+  "lr": 0.004347075176524877,
+  "momentum": 0.8966803760319638,
+  "weight_decay": 3.6182488914880986e-05,
+  "batch_size": 2,
+  "grad_clip": 7.56167489452533,
+  "scheduler": "StepLR",
+  "step_size": 1,
+  "gamma": 0.8000666140602718,
+  "rpn_fg_iou_thresh": 0.587295981534914,
+  "rpn_bg_iou_thresh": 0.3171936451138014,
+  "box_score_thresh": 0.04181394269396835,
+  "best_map": 0.6428023154484175,
+  "total_trials": 20
+}
